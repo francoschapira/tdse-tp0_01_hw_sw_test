@@ -1,4 +1,4 @@
-<img width="576" height="1280" alt="1000034842" src="https://github.com/user-attachments/assets/ccccbfc2-609a-4d51-abc2-e415657fa9ed" /># Propuesta de Trabajo Final: Dispensador interactivo de premios para mascotas
+Propuesta de Trabajo Final: Dispensador interactivo de premios para mascotas
 
 * **Autores:** Marina Gloc, Franco Schapira
 * **Padrones:** 111698, 103462
