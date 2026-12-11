@@ -1,8 +1,8 @@
 Propuesta de Trabajo Final: Dispensador interactivo de premios para mascotas
 
-* **Autores:** Marina Gloc, Franco Schapira
-* **Padrones:** 111698, 103462
-* **Fecha:** 2do cuatrimestre 2026
+**Autores:** Marina Gloc, Franco Schapira
+**Padrones:** 111698, 103462
+**Fecha:** 2do cuatrimestre 2026
 
 ---
 
@@ -103,7 +103,7 @@ Utilizando una Máquina de Estados Finitos (FSM) se gestiona la lógica del comp
 
 El siguiente diagrama representa la Máquina de Estados Finitos (FSM):
 
-![Uploading TPF_Export (1).png…]()
+![Figura 3: Diagrama de estados (Statechart)](media/figura3_statechart.png)
 
 *Figura 3: Diagrama de estados (Statechart)*
 
