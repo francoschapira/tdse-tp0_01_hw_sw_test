@@ -1,4 +1,4 @@
-# Propuesta de Trabajo Final: Dispensador interactivo de premios para mascotas
+<img width="576" height="1280" alt="1000034842" src="https://github.com/user-attachments/assets/ccccbfc2-609a-4d51-abc2-e415657fa9ed" /># Propuesta de Trabajo Final: Dispensador interactivo de premios para mascotas
 
 * **Autores:** Marina Gloc, Franco Schapira
 * **Padrones:** 111698, 103462
@@ -80,10 +80,12 @@ En esta sección se prueba el correcto funcionamiento de los módulos del firmwa
 
 A continuación se presenta el conexionado final de los componentes del dispensador automático sobre la placa NUCLEO-F103RB.
 
-![Figura 1: Vista de Cableado (Prototipo Físico)](media/figura1_cableado.jpg)
+<img width="576" height="1280" alt="1000034842" src="https://github.com/user-attachments/assets/797a7234-26c2-43e2-bdaa-2f46d241e9b2" />
+
 *Figura 1: Vista de Cableado (Prototipo Físico)*
 
-![Figura 2: Esquema Eléctrico](media/figura2_esquema.jpg)
+<img width="1600" height="1137" alt="1000034843" src="https://github.com/user-attachments/assets/c9ba56cd-da31-406a-b926-7070bff1893e" />
+
 *Figura 2: Esquema Eléctrico*
 
 ---
@@ -101,7 +103,8 @@ Utilizando una Máquina de Estados Finitos (FSM) se gestiona la lógica del comp
 
 El siguiente diagrama representa la Máquina de Estados Finitos (FSM):
 
-![Figura 3: Diagrama de estados (Statechart)](media/figura3_statechart.png)
+![Uploading TPF_Export (1).png…]()
+
 *Figura 3: Diagrama de estados (Statechart)*
 
 ---
